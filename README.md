@@ -11,7 +11,7 @@ Build, gate, and ship human-in-the-loop AI agents on your own stack — with per
 
 ## Live Demo
 
-- **Try it live (Zero-Key Demo Mode):** `[YOUR_CUSTOM_DOMAIN]` *(coming live shortly)*
+- **Try it live (Zero-Key Demo Mode):** [https://getqualify.in](https://getqualify.in)
 
 ---
 
